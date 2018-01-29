@@ -1,4 +1,4 @@
-Welcome to the Web Fundamentals for Journalists (Spring 2018)!
+Welcome to the Web Fundamentals for Journalists (Spring 2018) Wiki!
 
 **SLIDES**
 
