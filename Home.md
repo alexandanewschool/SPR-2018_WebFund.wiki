@@ -1,6 +1,7 @@
 Welcome to the Web Fundamentals for Journalists (Spring 2018) Wiki!
 
 **SLIDES**
+*[Class 1:](https://docs.google.com/presentation/d/1zamCAQMTCoVZcbsNILEXjd429rpEQfD8YofMF5-0eXA/edit?usp=sharing)
 
 
 
