@@ -10,6 +10,7 @@ Welcome to the Web Fundamentals for Journalists (Spring 2018) Wiki!
 * [CSS Frameworks](https://docs.google.com/presentation/d/1ZV5pnELIumyVt8LMhW03e8RdhyGdE1jIEA2WGwOduRE/edit?usp=sharing)
 * [Beginner Javascript](https://docs.google.com/presentation/d/11IP7NX6RcaU4wcfb8K2t1I5T9vwHrkrnOR1F2KX-ymE/edit?usp=sharing)
 * [Advanced Javascript](https://docs.google.com/presentation/d/1YbPytH6SXMb17_P3L_v-zDKTCturrNRRnaP0bfd74NY/edit?usp=sharing)
+* [jQuery](https://drive.google.com/open?id=1RTetpYvQ1Om2YobTq3g_LRy5RhnUzF2ElvjOv-EVfdw)
 
 **Other Resources**
 * Code Academy has great tutorials [here](https://www.codecademy.com/learn).
