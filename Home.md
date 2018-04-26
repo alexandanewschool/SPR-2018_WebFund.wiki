@@ -13,6 +13,7 @@ Welcome to the Web Fundamentals for Journalists (Spring 2018) Wiki!
 * [jQuery](https://drive.google.com/open?id=1RTetpYvQ1Om2YobTq3g_LRy5RhnUzF2ElvjOv-EVfdw)
 * [Web Design & Wireframing](https://docs.google.com/presentation/d/1ebV1shlO_XUwxn40gVK7Cpk6_7MFl8wBh0b0mkKERNU/edit?usp=sharing) 
 * [Charts](https://drive.google.com/open?id=1ydXS65PcH_IefZdoUkOUlWsHpPHJWPoDH4GJXPJ_Arw)
+* [How to Add Final Projects on Github Pages](https://docs.google.com/presentation/d/1lqrpSnLtop0k5cRWp3PEGlepYIP5xzOjHovIcUfFvao/edit?usp=sharing)
 
 **Other Resources**
 * Code Academy has great tutorials [here](https://www.codecademy.com/learn).
